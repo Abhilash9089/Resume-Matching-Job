@@ -1,0 +1,48 @@
+JOHN DOE
+Software Developer
+Email: john.doe@example.com
+Phone: (555) 123-4567
+
+EXPERIENCE
+Senior Full Stack Developer - Tech Corp (2020-2024)
+• Developed web applications using React, Node.js, and MongoDB
+• Led a team of 5 developers on multiple projects
+• Implemented microservices architecture using Docker and Kubernetes
+• 4 years of experience in full-stack development
+
+Software Engineer - StartupXYZ (2018-2020)
+• Built responsive web applications using JavaScript, HTML, CSS
+• Worked with Python Django framework for backend development
+• Collaborated with cross-functional teams using Agile methodology
+• 2 years of experience in web development
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology (2014-2018)
+• Graduated with honors
+• Relevant coursework: Data Structures, Algorithms, Database Systems
+
+SKILLS
+Programming Languages: JavaScript, Python, Java, TypeScript
+Frontend: React, Angular, Vue.js, HTML5, CSS3, Bootstrap
+Backend: Node.js, Express, Django, Flask, Spring Boot
+Databases: MongoDB, PostgreSQL, MySQL, Redis
+Cloud & DevOps: AWS, Docker, Kubernetes, Jenkins, Git
+Other: REST APIs, GraphQL, Microservices, Agile, Scrum
+
+PROJECTS
+E-commerce Platform (2023)
+• Built a full-stack e-commerce application using MERN stack
+• Implemented payment integration with Stripe
+• Deployed on AWS with CI/CD pipeline
+
+Task Management System (2022)
+• Developed a collaborative task management tool
+• Used React for frontend and Node.js/Express for backend
+• Integrated real-time features using Socket.io
+
+CERTIFICATIONS
+• AWS Certified Developer Associate (2023)
+• MongoDB Certified Developer (2022)
+• Scrum Master Certification (2021)
+

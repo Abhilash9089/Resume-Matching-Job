@@ -1,0 +1,19 @@
+{
+  "name": "resume-search-system",
+  "version": "1.0.0",
+  "description": "MERN Stack Resume Search & Job Matching System",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["resume", "job-matching", "mern", "react", "node.js", "mongodb"],
+  "author": "Resume Search System",
+  "license": "MIT"
+}
